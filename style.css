@@ -1,0 +1,33 @@
+
+
+.navbar{
+    background-color: #F1E9E9;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 70px; 
+    border-radius: 30px;
+    
+
+}
+
+.logo{ 
+    font-family: 'Times New Roman', Times, serif;
+    color: #612D53;
+    font-weight: bolder;
+    padding: 20px;
+
+}
+.menu{ 
+    display: flex;
+    gap:20px
+
+}
+ .menu a{ 
+    color: #612D53; 
+    padding: 15px;
+    border: 1px white;
+    text-decoration: none;
+
+ }
+ 
